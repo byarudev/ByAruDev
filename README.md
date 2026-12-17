@@ -23,28 +23,28 @@
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
-<a href="https://yourwebsite.com">
-  <img src="https://img.shields.io/badge/Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/>
+<a href="https://github.com">
+  <img src="https://img.shields.io/badge/Website-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portolio"/>
 </a>
 
-<a href="https://instagram.com/YOUR_USERNAME">
+<a href="https://instagram.com">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <br>
 
-<a href="mailto:your@email.com">
+<a href="mailto:byarudev@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://buymeacoffee.com/YOUR_USERNAME">
+<a href="https://buymeacoffee.com">
   <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000" alt="Buy Me a Coffee"/>
 </a>
 
-<a href="https://patreon.com/YOUR_USERNAME">
+<a href="https://patreon.com">
   <img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_USERNAME">
+<a href="https://www.linkedin.com">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 </div>
@@ -52,23 +52,17 @@
 </a>
 </div>
 
-> [!CAUTION]
-> Some sections, projects, and links on this profile may be incomplete or not work yet. I'm still finishing things up
-
 ---
 
-## 🚀 A little about me...
+## A little about me...
 
-I am a **Grade 12 student and aspiring Full-Stack & Software Developer** passionate about building meaningful digital experiences.
+I am a **Grade 12 student and aspiring Full-Stack & Software Developer** passionate about building solutions to everyday problems.
 
 I focus on:
 
-* 💡 Turning ideas into real products
-* 🎨 Blending functionality with design
-* 🚀 Building full-stack & creative web projects
-
-Tech I work with:
-**JavaScript, Python, Node.js, Express, Flask, FastAPI, MongoDB, GSAP, Three.js**
+*  Turning ideas into real products
+*  Blending functionality with design
+*  Building full-stack & creative web projects
 
 ---
 
