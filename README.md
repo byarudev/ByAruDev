@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="220" src="don-wave.gif" alt="ByAruDev says hi"/>
+<img width="220" src="don-wave.gif" alt="DonQ Limbus :)"/>
 
 <br/>
 <br/>
@@ -56,43 +56,42 @@
 
 ## A little about me...
 
-I am a **Grade 12 student and aspiring Full-Stack & Software Developer** passionate about building solutions to everyday problems.
-
-I focus on:
-
-*  Turning ideas into real products
-*  Blending functionality with design
-*  Building full-stack & creative web projects
+I like making stuff. That pretty much sums up my character. Whether its redesigning a website, or building an app to solve a problem, bringing my ideas and dreams to life is what I am here for.
 
 ---
 
 ## 🏢 My Organizations (Clickable)
 
 <div align="center">
-<table>
-<tr>
-<td><a href="https://github.com/ByAruDev-AruLabs"><img src="./assets/AruLabs.png" width="330" height="180"/></a></td>
-<td><a href="https://github.com/ByAruDev-AruUI"><img src="./assets/AruUI.png" width="330" height="180"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/ByAruDev-AruAlgo"><img src="./assets/AruAlgo.png" width="330" height="180"/></a></td>
-<td><a href="https://github.com/ByAruDev-AruNotes"><img src="./assets/AruNotes.png" width="330" height="180"/></a></td>
-</tr>
-</table>
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/ByAruDev-AruLabs">
+          <img src="./assets/AruLabs.png" width="330" height="180"/>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/ByAruDev-AruUI">
+          <img src="./assets/AruUI.png" width="330" height="180"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="https://github.com/ByAruDev-AruAlgo">
+          <img src="./assets/AruAlgo.png" width="330" height="180"/>
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
-
 ---
 
 ## 🛠️ Tech Stack
 
-| Category      | Stack                                                                                     |
-| ------------- | ----------------------------------------------------------------------------------------- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,python,java,rust" />                          |
-| **Frontend**  | <img src="https://skillicons.dev/icons?i=html,css,tailwind,threejs,blender" />            |
-| **Backend**   | <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi" />                 |
-| **Database**  | <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql" />                       |
-| **Tools**     | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,figma" /> |
-| **Security** | <img src='https://skillicons.dev/icons?i=linux,bash' /> |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,java,rust,html,css,tailwind,threejs,blender,nodejs,express,flask,fastapi,mongodb,firebase,mysql,git,github,docker,linux,vscode,postman,figma,bash&theme=dark" />
+</p>
 
 ---
 
