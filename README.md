@@ -68,19 +68,19 @@ Anyhow, welcome to my Github :)
     <tr>
       <td align="center">
         <a href="https://github.com/ByAruDev-AruLabs">
-          <img src="./assets/AruLabs.png" width="330" height="180"/>
+          <img src="./assets/DESIGN.png" width="330" height="180"/>
         </a>
       </td>
       <td align="center">
         <a href="https://github.com/ByAruDev-AruUI">
-          <img src="./assets/AruUI.png" width="330" height="180"/>
+          <img src="./assets/MAKE.png" width="330" height="180"/>
         </a>
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
         <a href="https://github.com/ByAruDev-AruAlgo">
-          <img src="./assets/AruAlgo.png" width="330" height="180"/>
+          <img src="./assets/LEARN.png" width="330" height="180"/>
         </a>
       </td>
     </tr>
