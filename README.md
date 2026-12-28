@@ -64,27 +64,10 @@ Anyhow, welcome to my Github :)
 ## My Organizations
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/ByAruDev-AruLabs">
-          <img src="./assets/DESIGN.png" width="330" height="180"/>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/ByAruDev-AruUI">
-          <img src="./assets/MAKE.png" width="330" height="180"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://github.com/ByAruDev-AruAlgo">
-          <img src="./assets/LEARN.png" width="330" height="180"/>
-        </a>
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/D-E-SIGN"><img src="./assets/DESIGN.png" width="330" height="180" title="D.E.SIGN" alt="AruLabs"/></a>
+  <a href="https://github.com/M-A-KE"><img src="./assets/MAKE.png" width="330" height="180" title="M.A.KE" alt="AruUI"/></a>
+  <br/>
+  <a href="https://github.com/L-E-ARN"><img src="./assets/LEARN.png" width="330" height="180" title="L.E.ARN" alt="AruAlgo"/></a>
 </div>
 
 ---
@@ -92,9 +75,31 @@ Anyhow, welcome to my Github :)
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,rust,html,css,tailwind,threejs,blender,nodejs,express,flask,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" title="JavaScript" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" title="Python" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" title="Java" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" title="Rust" alt="Rust"/>
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" title="HTML" alt="HTML"/>
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" title="CSS" alt="CSS"/>
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" title="Tailwind CSS" alt="Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=threejs&theme=dark" width="48" title="Three.js" alt="Three.js"/>
+  <img src="https://skillicons.dev/icons?i=blender&theme=dark" width="48" title="Blender" alt="Blender"/>
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" title="Node.js" alt="Node.js"/>
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" title="Express" alt="Express"/>
+  <img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" title="Flask" alt="Flask"/>
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" title="FastAPI" alt="FastAPI"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,git,github,docker,linux,vscode,postman,figma,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" title="MongoDB" alt="MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" title="Firebase" alt="Firebase"/>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" title="MySQL" alt="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" title="Git" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" title="GitHub" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" title="Docker" alt="Docker"/>
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" title="Linux" alt="Linux"/>
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" title="VS Code" alt="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" title="Postman" alt="Postman"/>
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" title="Figma" alt="Figma"/>
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" title="Bash" alt="Bash"/>
 </div>
 
 ---
@@ -102,8 +107,8 @@ Anyhow, welcome to my Github :)
 ## Certifications & Awards
 
 <div align="center">
-  <img src="./assets/Kaggle-Py.png" width="150" alt="Certificate 1" />
-  <img src="./assets/Kaggle-Intro-ML.png" width="150" alt="Certificate 2" />
+  <img src="./assets/Kaggle-Py.png" width="350" title="Kaggle: Python" alt="Kaggle Python"/>
+  <img src="./assets/Kaggle-Intro-ML.png" width="350" title="Kaggle: Intro to Machine Learning" alt="Kaggle Intro to Machine Learning"/>
 </div>
 
 ---
