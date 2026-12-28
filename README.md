@@ -102,11 +102,8 @@ Anyhow, welcome to my Github :)
 ## Certifications & Awards
 
 <div align="center">
-  <img src="./assets/certificate.webp" width="150" alt="Certificate 1" />
-  <img src="./assets/certificate.webp" width="150" alt="Certificate 2" />
-  <img src="./assets/certificate.webp" width="150" alt="Certificate 3" />
-  <img src="./assets/certificate.webp" width="150" alt="Certificate 4" />
-  <img src="./assets/certificate.webp" width="150" alt="Certificate 5" />
+  <img src="./assets/Kaggle-Py.png" width="150" alt="Certificate 1" />
+  <img src="./assets/Kaggle-Intro-ML.png" width="150" alt="Certificate 2" />
 </div>
 
 ---
