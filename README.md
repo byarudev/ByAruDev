@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="220" src="don-wave.gif" alt="DonQ Limbus :)"/>
+<img width="220" src="./assets/don-wave.gif" alt="DonQ Limbus :)"/>
 
 <br/>
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Comfortaa&size=34&duration=3000&pause=2500&center=true&vCenter=true&repeat=false&width=420&height=70&lines=Hi%2C+I%27m+ByAruDev+%F0%9F%91%8B" alt="Typing SVG" />
- 
+
 </div>
 
 <div align="center">
@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<br>
+<br/>
 
 <a href="mailto:byarudev@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -49,18 +49,19 @@
 </a>
 </div>
 
-</a>
-</div>
-
 ---
 
 ## A little about me...
 
-I like making stuff. That pretty much sums up my character. Whether its redesigning a website, or building an app to solve a problem, bringing my ideas and dreams to life is what I am here for.
+Hey! I'm Aru, a student who is interested in coding, graphic design, reading, working out, travelling, and meeting new people. I got into coding because I enjoy tackling problems hands-on, but what kept me hooked was the freedom to turn my ideas into something tangible. For me, it's a way of thinking as well as a form of expression.
+
+I often have far too many ideas and a habit of wanting to explore all of them. I see creating things as one of the freest form of expression. Right now, I'm diving into astrophysics, exploring smart UI/UX designs, and, if I'm being honest, trying not to let my perfectionism get the better of me.
+
+Anyhow, welcome to my Github :)
 
 ---
 
-## 🏢 My Organizations (Clickable)
+## My Organizations
 
 <div align="center">
   <table>
@@ -85,39 +86,32 @@ I like making stuff. That pretty much sums up my character. Whether its redesign
     </tr>
   </table>
 </div>
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,rust,html,css,tailwind,threejs,blender,nodejs,express,flask,fastapi,mongodb,firebase,mysql,git,github,docker,linux,vscode,postman,figma,bash&theme=dark" />
-</p>
 
 ---
 
-## 🏆 Certifications & Awards
+## Tech Stack
 
-<details>
-  <summary><b>📜 Certifications</b></summary>
-
-- 🏅 Add your certification here
-- 🏅 Add your certification here
-- 🏅 Add your certification here
-
-</details>
-
-<details>
-  <summary><b>🏆 Awards</b></summary>
-
-- 🥇 Add your award here
-- 🥈 Add your award here
-- 🏅 Add your award here
-
-</details>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,java,rust,html,css,tailwind,threejs,blender,nodejs,express,flask,fastapi&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,git,github,docker,linux,vscode,postman,figma,bash&theme=dark" />
+</div>
 
 ---
 
-## 📊 Statistics
+## Certifications & Awards
+
+<div align="center">
+  <img src="./assets/certificate.webp" width="150" alt="Certificate 1" />
+  <img src="./assets/certificate.webp" width="150" alt="Certificate 2" />
+  <img src="./assets/certificate.webp" width="150" alt="Certificate 3" />
+  <img src="./assets/certificate.webp" width="150" alt="Certificate 4" />
+  <img src="./assets/certificate.webp" width="150" alt="Certificate 5" />
+</div>
+
+---
+
+## Statistics
 
 <div align="center">
 
@@ -134,6 +128,3 @@ I like making stuff. That pretty much sums up my character. Whether its redesign
 </div>
 
 ---
-
-</div>
-
