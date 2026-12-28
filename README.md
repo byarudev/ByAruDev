@@ -117,15 +117,13 @@ Anyhow, welcome to my Github :)
 
 <div align="center">
 
-<img src="./profile/streak.svg" alt="GitHub Streak"/>
-
+<img src="./profile/overview.svg" width="800" alt="Contribution overview"/>
 <br/><br/>
-
-<img src="./profile/top-langs.svg" alt="Top Languages"/>
-
+<img src="./profile/activity.svg" width="800" alt="Weekly contributions"/>
 <br/><br/>
-
-<img src="./profile/stats.svg" alt="GitHub Stats"/>
+<img src="./profile/languages.svg" width="800" alt="Most used languages"/>
+<br/><br/>
+<img src="./profile/streak.svg" alt="GitHub streak"/>
 
 </div>
 
