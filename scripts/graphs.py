@@ -3,7 +3,7 @@ from collections import Counter
 from html import escape
 
 USER = "ByAruDev"
-OWNERS = [USER, "D-E-SIGN", "M-A-KE", "L-E-ARN"]
+OWNERS = [USER, "M-A-KE", "D-E-SIGN", "L-E-ARN"]
 BG, TEXT, MUTED, ACCENT = "#0d1117", "#c9d1d9", "#8b949e", "#58a6ff"
 
 
@@ -31,6 +31,37 @@ def card(name, title, body, height):
 def text(x, y, value, size=13, fill=TEXT, anchor="start"):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" '
             f'text-anchor="{anchor}">{escape(str(value))}</text>')
+
+
+def recent():
+    found = []
+    for owner in OWNERS:
+        data = query("""query($o: String!) { repositoryOwner(login: $o) {
+          repositories(first: 6, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER,
+                       orderBy: {field: PUSHED_AT, direction: DESC}) {
+            nodes { name url description pushedAt } } } }""", o=owner)
+        found += (data["repositoryOwner"] or {}).get("repositories", {}).get("nodes", [])
+    found = [r for r in found if r["name"].lower() != USER.lower() and r["pushedAt"]]
+    found.sort(key=lambda r: r["pushedAt"], reverse=True)
+    with open("README.md", encoding="utf-8") as f:
+        readme = f.read()
+    start, end = "<!--RECENT:START-->", "<!--RECENT:END-->"
+    if start not in readme or end not in readme:
+        return
+    head, rest = readme.split(start, 1)
+    block, tail = rest.split(end, 1)
+    notes = {}
+    if os.path.exists("descriptions.json"):
+        with open("descriptions.json", encoding="utf-8") as f:
+            notes = json.load(f)
+    lines = []
+    for r in found[:5]:
+        note = escape(notes.get(r["name"], ""), quote=False)
+        lines.append(f'- [**{r["name"]}**]({r["url"]}) ({r["pushedAt"][:10]})'
+                     + (f": {note}" if note else ""))
+    lines = lines or ["- Something new is on the way."]
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(head + start + "\n" + "\n".join(lines) + "\n" + end + tail)
 
 
 def main():
@@ -61,7 +92,7 @@ def main():
     body = "".join(text(80 + i * 160, 95, v, 30, TEXT, "middle") +
                    text(80 + i * 160, 118, k, 13, MUTED, "middle")
                    for i, (k, v) in enumerate(items))
-    card("overview", "Last year at a glance", body, 140)
+    card("overview", "Last 12 months at a glance", body, 140)
 
     weeks = [sum(d["contributionCount"] for d in w["contributionDays"])
              for w in calendar["weeks"]]
@@ -99,3 +130,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    recent()
