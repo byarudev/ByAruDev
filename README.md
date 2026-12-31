@@ -1,4 +1,10 @@
 <div align="center">
+  <img src="./assets/new-year.svg" width="800" alt="Happy New Year 2027!"/>
+</div>
+
+<br/>
+
+<div align="center">
 
 <img width="220" src="./assets/don-wave.gif" alt="DonQ Limbus :)"/>
 
